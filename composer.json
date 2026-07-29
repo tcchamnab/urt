@@ -1,0 +1,19 @@
+{
+    "name": "npic/university-thesis-repository",
+    "description": "University Thesis Repository Plugin for NPIC",
+    "type": "wordpress-plugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Nab"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "UTR\\": "app/",
+            "UTR\\Modules\\": "modules/"
+        }
+    }
+}
